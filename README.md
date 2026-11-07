@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/sanjay434343/sanjay434343/main/stats.svg" width="100%" alt="10+ apps shipped, 1st place cybersecurity hackathon, 2nd place web development hackathon, VVDN computer vision internship"/>
+<img src="https://raw.githubusercontent.com/sanjay434343/sanjay434343/main/stats.svg" width="100%" alt="10+ apps shipped, 22st place cybersecurity hackathon, 2nd place web development hackathon, VVDN computer vision internship"/>
 
 </div>
 
