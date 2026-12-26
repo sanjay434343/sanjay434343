@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./resume.gif" width="100%" alt="A blob character reveals Sanjay's resume section by section"/>
+<img src="https://raw.githubusercontent.com/sanjay434343/sanjay434343/main/resume.gif" width="100%" alt="A blob character reveals Sanjay's resume section by section"/>
 
 # Sanjay
 **Flutter Developer · On-Device AI · Full-Stack · Open to work**
@@ -45,7 +45,7 @@
 <summary><b>▶ Show all builds (animated)</b></summary>
 <br/>
 
-<img src="./builds.svg" width="100%" alt="Animated showcase of fourteen projects"/>
+<img src="https://raw.githubusercontent.com/sanjay434343/sanjay434343/main/builds.svg" width="100%" alt="Animated showcase of fourteen projects"/>
 
 | Build | What it does | The twist |
 |:--|:--|:--|
