@@ -1,64 +1,140 @@
-<h1 align="center">Sanjay</h1>
+<div align="center">
 
-<p align="center">
-<b>Flutter Developer · On-Device AI · Full-Stack</b><br/>
-<a href="mailto:sanjay434343@gmail.com">sanjay434343@gmail.com</a> ·
-<a href="https://github.com/sanjay434343">GitHub</a> ·
-<a href="https://sanjayworks.netlify.app">Portfolio</a><br/>
-🟢 Open to work
-</p>
+<br/><br/>
+
+<sub>A  P O C K E T - S I Z E D  P I C T U R E</sub>
+
+# N O &nbsp; S I G N A L
+
+<sub>starring <b>SANJAY</b> · Flutter developer</sub>
+
+<br/>
+
+**▼ Tap each scene, in order ▼**
+
+<br/><br/>
+
+</div>
+
+<details>
+<summary><b>▶ SCENE 1 — The tunnel</b></summary>
+
+```text
+INT. TRAIN - EVENING
+
+   ▂▄▆█   5G
+   ▂▄▆_   4G
+   ▂▄__   3G
+   ▂___   E
+   ____   NO SIGNAL
+```
+
+The train goes dark. Every app on the phone starts spinning.
+
+```text
+   Loading...
+   Loading...
+   Check your connection.
+```
+
+<p align="center"><i>Every app but one.</i></p>
+
+</details>
+
+<details>
+<summary><b>▶ SCENE 2 — The search</b></summary>
+
+```text
+CLOSE ON: THE SCREEN
+
+   ┌──────────────────────────┐
+   │ 🔍 that file from monday_ │
+   └──────────────────────────┘
+          ↓
+      found. offline.
+```
+
+**PIPIT** — universal search that works without the internet.
+
+<p align="center"><i>"Where's the server?"<br/>"In your hand."</i></p>
+
+</details>
+
+<details>
+<summary><b>▶ SCENE 3 — The montage</b></summary>
+
+```text
+CUT TO:  a wardrobe      →  DROBE
+         a receipt       →  MINTY
+         a warranty      →  TREZO
+         a plate of food →  PANDA
+         an old street   →  WOVO
+```
+
+Clothes sorted. Expenses filled in. Warranty dates kept. Lunch identified. A street tells its history.
+
+</details>
+
+<details>
+<summary><b>▶ SCENE 4 — Flashback</b></summary>
+
+```text
+EARLIER
+
+   VVDN TECHNOLOGIES .... computer vision
+   KIT COLLEGE .......... hackathon WINNER
+   WEB DEV HACKATHON .... runner-up
+   BHARATHIAR UNIV. ..... AI & ML, 2026
+```
+
+Messy data. Dead batteries. Models too big for the phone.
+
+<p align="center"><i>A demo is not a product.</i></p>
+
+</details>
+
+<details>
+<summary><b>▶ SCENE 5 — Daylight</b></summary>
+
+```text
+EXT. END OF THE TUNNEL
+
+   ____ → ▂___ → ▂▄▆_ → ▂▄▆█
+```
+
+The signal returns. The phone didn't need it.
+
+<div align="center">
+
+### AI should live where your data lives.
+
+**F I N**
+
+</div>
+
+</details>
+
+<br/>
+
+<div align="center">
 
 ---
 
-### PROFILE
+**E N D &nbsp; C R E D I T S**
 
-Flutter developer who ships AI features that run **on the device**, not on a server. I own the whole path from interface and logic to data, model and deployment, and design around memory, battery, network and privacy.
+| | |
+|--:|:--|
+| Written & built by | **Sanjay** |
+| Flutter · Dart | daily |
+| Node.js · Python · Firebase | strong |
+| On-device AI | LiteRT · Gemma · Ollama |
+| Filmed in | Coimbatore · Chennai · Bangalore · Remote |
+| Spoken in | Tamil · English · Kannada |
 
-### EXPERIENCE
+<br/>
 
-**Computer Vision Intern** · VVDN Technologies<br/>
-Worked on real computer-vision problems, including YOLOv5-based detection, with messy data and real constraints.
+**SEQUEL: your project.** Open to work.
 
-**Business Owner** · SME Services · Coimbatore, Pollachi, Tiruppur<br/>
-Run a services business, handling clients, deadlines and delivery responsibility.
+[✉ Cast me](mailto:sanjay434343@gmail.com) · [Portfolio](https://sanjayworks.netlify.app) · [All films](https://github.com/sanjay434343?tab=repositories)
 
-### PROJECTS
-
-| Project | What it does |
-|:--|:--|
-| [**Pipit**](https://github.com/sanjay434343/Pipit) | Universal search that works offline |
-| [**Carryon**](https://github.com/sanjay434343/Carryon) | Cloud storage with no database, built on Telegram |
-| **Drobe** | An AI wardrobe that never goes online |
-| [**Minty**](https://github.com/sanjay434343/Minty) | Expense tracking that fills itself in |
-| **Revisit** | Saves Instagram reels; AI summarises and categorises them |
-| **Spark** | Local AI chat on an Ollama pipeline |
-
-<sub>Also: Panda (AI food tracker) · Trezo (offline warranty tracker) · Wovo (location-based audio history) · Resolve (media downloader)</sub>
-
-### SKILLS
-
-| Level | Tools |
-|:--|:--|
-| **Daily** | Flutter, Dart, Git |
-| **Strong** | Firebase, Node.js, Python |
-| **Working** | React, Next.js, TypeScript, Kotlin |
-| **On-device AI** | LiteRT, Gemma, Ollama, OCR, computer vision |
-| **Exploring** | Quantization, local LLMs |
-
-### ACHIEVEMENTS
-
-- **Winner**, Cybersecurity hackathon, KIT College
-- **Runner-up**, Web development hackathon
-- **Certified**, Internet of Things, Infosys Springboard
-
-### EDUCATION
-
-**B.Sc. Computer Science (AI & ML)** · Bharathiar University · Class of 2026
-
----
-
-<p align="center">
-<sub><b>Looking for:</b> Flutter · Full-stack · Applied AI/ML · Freelance<br/>
-<b>Locations:</b> Coimbatore · Chennai · Bangalore · Remote<br/>
-<b>Languages:</b> Tamil · English · Kannada</sub>
-</p>
+</div>
